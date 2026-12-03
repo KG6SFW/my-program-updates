@@ -1,0 +1,18 @@
+{
+  "version": "2.6.7",
+  "notes": "EmComm-View 2.6.7: update source left blank by default; update.json can list a download for Windows and each Raspberry Pi type.",
+  "url": "https://github.com/KG6SFW/EmComm-View/releases/download/v2.6.7/EmComm-View-2.6.7.exe",
+  "sha256": "6c4d2131c366a104589684ea791262c7cf4c6854ac364333e28f2b1e40dc6e62",
+  "windows": {
+    "url": "https://github.com/KG6SFW/EmComm-View/releases/download/v2.6.7/EmComm-View-2.6.7.exe",
+    "sha256": "6c4d2131c366a104589684ea791262c7cf4c6854ac364333e28f2b1e40dc6e62"
+  },
+  "linux-arm64": {
+    "url": "https://github.com/KG6SFW/EmComm-View/releases/download/v2.6.7/emcomm-view-2.6.7-linux-arm64",
+    "sha256": "c7d5726b209b128b476da03da069cc56fab56d0c1bc97acc87d4e122648d6cc8"
+  },
+  "linux-armhf": {
+    "url": "https://github.com/KG6SFW/EmComm-View/releases/download/v2.6.7/emcomm-view-2.6.7-linux-armhf",
+    "sha256": "ca1775619f923502564c9f46aae4b39b4a8c46c01df322fc30ff32abe07d0678"
+  }
+}
